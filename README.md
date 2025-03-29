@@ -1,4 +1,4 @@
-
+Rucellmai61-patch-2https://github.com/Rucellmai61/2223113758/actions/workflows/0-welcome.yml/badge.svg?event=branch_protection_rule
 # Haikus for Codespaces
 
 This is a quick node project template for demoing Codespaces. It is based on the [Azure node sample](https://github.com/Azure-Samples/nodejs-docs-hello-world). It's great!!!
